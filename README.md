@@ -79,7 +79,7 @@ name (required)
 
 description
 
-owner → User
+owner => User
 
 members: [User]
 
@@ -93,11 +93,11 @@ title (required)
 
 description
 
-assignedTo → User
+assignedTo => User
 
-createdBy → User
+createdBy => User
 
-project → Project
+project => Project
 
 status: todo | in progress | done
 
@@ -109,7 +109,7 @@ createdAt
 
  Notification Model
 
-user → User
+user => User
 
 type: task-assigned | task-due
 
